@@ -1,5 +1,6 @@
 Instructions courtesy of Michael Tautschnig:
 
+In the following I'm assuming you are building using GCC and profiling using gprof.
 
 1. Build with profiling support:
   make -j8 CXXFLAGS="-O2 -pg -finline-limit=4" LINKFLAGS="-pg"
